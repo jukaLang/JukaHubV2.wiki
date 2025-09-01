@@ -16,5 +16,7 @@ Player Application: Developed in Go, this player takes the jukaconfig.json file 
 
 - On mobile: Use the + button to add elements to the canvas Tap elements to select and edit properties Use drag handles to reposition elements Select elements to edit properties in the right sidebar Use the "Download Config" button when finished Combine with the JukaGUI template from [GitHub releases](https://github.com/jukaLang/JukaGUI/releases)
 
+FOR MORE INFO: https://github.com/jukaLang/JukaGUI/wiki/In%E2%80%90depth-use-of-JukaGUI
+
 JukaGUI website: https://generate.jukalang.com/
 
