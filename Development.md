@@ -44,3 +44,24 @@ To run the application using the player:
 3. The application should launch as per the configurations defined in the jukaconfig.json file.
 
 
+## Contributing
+
+We welcome contributions from the community. If you wish to contribute, please follow these steps:
+
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature-branch`).
+3. Make your modifications.
+4. Commit your changes (`git commit -m 'Add feature'`).
+5. Push to the branch (`git push origin feature-branch`).
+6. Open a pull request.
+
+## Support
+
+If you encounter any issues or have questions, feel free to join our [Discord Chat](https://discord.gg/R9qgJjh5jG) or raise an issue in the repository.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/jukaLang/JukaGUI/blob/main/LICENSE) file for details.
+
+
+
